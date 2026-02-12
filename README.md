@@ -100,6 +100,7 @@ Comparative evolutionary study among coronaviruses
 📎 Author
 
 FANNY R
+
 Undergraduate Bioinformatics Project
 Focused on applied sequence analysis and functional annotation.
 Linkedln:https://www.linkedin.com/in/fanny-samuel-bioinformatics
